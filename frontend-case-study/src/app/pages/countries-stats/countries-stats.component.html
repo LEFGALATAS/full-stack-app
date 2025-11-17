@@ -1,0 +1,24 @@
+<h2>Countries GDP per Capita Stats</h2>
+
+<table border="1" cellpadding="5">
+  <thead>
+    <tr>
+      <th>Country</th>
+      <th>Code</th>
+      <th>Year</th>
+      <th>Population</th>
+      <th>GDP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let country of countriesStats">
+      <td>{{ country.name }}</td>
+      <td>{{ country.countryCode3 }}</td>
+      <td>{{ country.year }}</td>
+      <td>{{ country.population | number }}</td>
+      <td>{{ country.gdp | number }}</td>
+    </tr>
+  </tbody>
+</table>
+
+<a routerLink="/home">Back to Home</a>

@@ -1,0 +1,10 @@
+com\qualco\CaseStudy\entity\CountryStatsId.class
+com\qualco\CaseStudy\entity\Continent.class
+com\qualco\CaseStudy\entity\CountryStats.class
+com\qualco\CaseStudy\CaseStudyApplication.class
+com\qualco\CaseStudy\entity\Guest.class
+com\qualco\CaseStudy\entity\RegionArea.class
+com\qualco\CaseStudy\entity\Country.class
+com\qualco\CaseStudy\entity\Region.class
+com\qualco\CaseStudy\entity\Language.class
+com\qualco\CaseStudy\entity\CountryLanguage.class

@@ -1,0 +1,19 @@
+<h2>Languages for Country</h2>
+
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>Language</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let lang of languages">
+        <td>{{ lang }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<button (click)="goBack()">Back to Countries List</button>

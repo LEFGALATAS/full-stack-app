@@ -1,0 +1,34 @@
+<h2>Countries List</h2>
+
+<table border="1" cellpadding="5">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Area</th>
+      <th>National Day</th>
+      <th>Code2</th>
+      <th>Code3</th>
+      <th>Region</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let country of countries">
+      <td>{{ country.id }}</td>
+      <td>
+        <a [routerLink]="['/country-languages', country.id]">
+          {{ country.name }}
+        </a>
+      </td>
+      <td>{{ country.area }} km²</td>
+      <td>{{ country.nationalDay ? (country.nationalDay | date:'mediumDate') : '-' }}</td>
+      <td>{{ country.code2 }}</td>
+      <td>{{ country.code3 }}</td>
+      <td>{{ country.region?.name }}</td>
+    </tr>
+  </tbody>
+</table>
+
+<a routerLink="/home">Back to Home</a>
+
+
