@@ -2,6 +2,11 @@
 
 This is a full-stack application with a **Spring Boot** backend and an **Angular** frontend.
 
+## Technologies
+- **Backend:** Java, Spring Boot, Maven
+- **Frontend:** Angular
+- **Database:** MariaDB
+
 ## Setup and Running
 
 ### Backend
